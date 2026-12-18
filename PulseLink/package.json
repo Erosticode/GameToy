@@ -1,0 +1,20 @@
+{
+  "name": "pulselink-gbc",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node bridge/main.js",
+    "demo": "node bridge/main.js --demo",
+    "test": "node --test test/*.test.js",
+    "test:rom": "node --test test/rom.mjs",
+    "build": "python rom/build.py"
+  },
+  "dependencies": {
+    "buttplug": "5.0.2"
+  },
+  "devDependencies": {
+    "ws": "8.23.3"
+  }
+}
