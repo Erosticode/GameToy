@@ -25,7 +25,7 @@ Wait for **SIM** (as in SIMULATED), then hold **A**. Use **Left** and **Right** 
 
 ## Play Pokémon Pinball with rumble
 
-The [IPS patch](PokemonPinball/PokemonPinball-PulseLink.ips) sends the game's rumble effects directly to the same bridge. Launch the patched game on its own.
+The [IPS patch](https://github.com/Erosticode/GameToy/releases/tag/v1.0.0) sends the game's rumble effects directly to the same bridge. Launch the patched game on its own.
 
 1. Supply your own copy of Pokémon Pinball (Europe, Rumble Version, revision 0). Check its SHA-256 against the [supported release](PokemonPinball/README.md).
 2. Apply the IPS patch to a copy of the game with an [IPS patcher](https://www.marcrobledo.com/RomPatcher.js/). For the PyBoy adapter, save the result as `PokemonPinball/PokemonPinball-PulseLink.gbc` under the project root.
@@ -35,7 +35,7 @@ The original and patched game ROMs are excluded from this repository.
 
 ## Connect a Chromatic
 
-Copy [PulseLink.gbc](PulseLink/PulseLink.gbc) or your patched game to a compatible flash cartridge. On a Chromatic running Shiny Relay, join the same trusted network as your computer and select **SYSTEM → LINK CABLE → NEARBY**.
+Copy [PulseLink.gbc](https://github.com/Erosticode/GameToy/releases/tag/v1.0.0) or your patched game to a compatible flash cartridge. On a Chromatic running Shiny Relay, join the same trusted network as your computer and select **SYSTEM → LINK CABLE → NEARBY**.
 
 Run `npm start` from `PulseLink/` after installing the Node.js dependencies with `npm ci`. Boot the cartridge and look for **PulseLink ready** in the terminal. This starts in simulation mode.
 
